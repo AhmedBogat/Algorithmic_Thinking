@@ -37,3 +37,4 @@ func Hashmain() {
 	//result := oaat(key, bits)
 	fmt.Printf("Hash: %d\n", oaat(key, bits))
 }
+//make a new 
